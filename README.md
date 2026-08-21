@@ -1,160 +1,313 @@
+<!-- ================================================================
+     JEREMIA XAVIER — GitHub Profile README
+     Redesigned: Terminal Persona aesthetic
+     ================================================================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,50:0d1b2a,100:00D9B1&height=130&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" width="100%"/>
+
 <div align="center">
 
-# Hi there, I'm Jeremia Xavier! 👋
+<!-- ── BOOT SEQUENCE ───────────────────────────────────────── -->
 
-### 🎓 Computer Application Post Graduate | 💻 Software Developer | 🚀 Tech Enthusiast
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=435&lines=Full+Stack+Developer;Problem+Solver;Always+Learning+New+Things" alt="Typing SVG" />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://jeremiaxavier.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremia-xavier/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JeremiaXavier)
-
-</div>
-
----
-
-## 🚀 About Me
-
-```javascript
-const jeremia = {
-    location: "India 🇮🇳",
-    education: "Post Graduate in Computer Applications",
-    currentFocus: "Building scalable web applications",
-    interests: ["Web Development", "Problem Solving", "Open Source"],
-    funFact: "I debug with console.log() and I'm not ashamed! 😄"
-};
+```
+╔══════════════════════════════════════════════════════════════╗
+║  $ ./init --user jeremia-xavier                              ║
+║  ──────────────────────────────────────────────────────────  ║
+║  ► name       Jeremia Xavier                                 ║
+║  ► role       Full-Stack Developer  |  CS Postgrad           ║
+║  ► location   India  🇮🇳                                      ║
+║  ► focus      Web · Python · AI/ML · Problem Solving         ║
+║  ► status     [████████░░]  actively building                ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
-- 🔭 I'm currently working on **exciting web development projects**
-- 🌱 I'm currently learning **advanced JavaScript frameworks and cloud technologies**
-- 👯 I'm looking to collaborate on **open source projects**
-- 💬 Ask me about **Web Development, JavaScript, Python, or anything tech**
-- 📫 How to reach me: **Check out my portfolio or LinkedIn**
-- ⚡ Fun fact: **I turn coffee into code ☕→💻**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00D9B1&center=true&vCenter=true&width=480&lines=Engineering+ideas+into+working+software.;Python+%7C+Java+%7C+JavaScript+%7C+PHP;Full-Stack+%2B+Data+%2B+AI+exploration.;Always+debugging%2C+always+shipping." alt="Typing SVG" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a0f1e?style=for-the-badge&logo=vercel&logoColor=00D9B1)](https://jeremiaxavier.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0f1e?style=for-the-badge&logo=linkedin&logoColor=00D9B1)](https://www.linkedin.com/in/jeremia-xavier/)
+[![Email](https://img.shields.io/badge/Email-0a0f1e?style=for-the-badge&logo=gmail&logoColor=00D9B1)](mailto:jeremiaxavier@zohomail.in)
+[![GitHub](https://img.shields.io/badge/GitHub-0a0f1e?style=for-the-badge&logo=github&logoColor=00D9B1)](https://github.com/JeremiaXavier)
+
+</div>
 
 ---
 
-## 💻 Tech Stack
+<!-- ── ABOUT ────────────────────────────────────────────────── -->
 
-### 🎨 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+## `> whoami`
 
-### ⚙️ Backend Development
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+```python
+class JeremiaXavier:
+    education  = "MCA — Post Graduate in Computer Applications"
+    location   = "India"
+    interests  = ["Full-Stack Web Dev", "Python", "AI/ML", "DSA", "Open Source"]
+    strengths  = ["Building end-to-end systems", "Clean backend logic", "Fast iteration"]
+    currently  = "Deepening expertise in ML pipelines and scalable web architecture"
+    approach   = "Ship → measure → improve → repeat"
+```
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### 💡 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### 🎨 Design Tools
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
-
-### 🛠️ Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+I build software that works. My foundation is in full-stack development with a growing pull toward data science and machine learning—I'm drawn to systems where code meets math and both need to be right.
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ── CURRENT FOCUS ────────────────────────────────────────── -->
+
+## `> ps aux | grep focus`
+
+```
+PID   PROCESS                          STATUS
+───   ───────────────────────────────  ──────────
+001   full-stack-web-projects          RUNNING
+002   python-ml-exploration            RUNNING
+003   dsa-problem-solving              RUNNING
+004   open-source-contributions        QUEUED
+005   react-node-deep-dive             LEARNING
+006   machine-learning-fundamentals    LEARNING
+```
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Currently Building**
+```
+→ Full-stack web applications
+→ Python backend services
+→ [YOUR PROJECT HERE]
+```
+
+</td>
+<td width="33%" valign="top">
+
+**Currently Learning**
+```
+→ React + Node.js ecosystem
+→ ML model development
+→ System design patterns
+```
+
+</td>
+<td width="33%" valign="top">
+
+**Interested In**
+```
+→ AI/ML engineering
+→ Open source dev
+→ Scalable architecture
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ── TECH STACK ──────────────────────────────────────────── -->
+
+## `> cat tech-stack.json`
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-0a0f1e?style=flat-square&logo=python&logoColor=00D9B1)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0f1e?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Java](https://img.shields.io/badge/Java-0a0f1e?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![PHP](https://img.shields.io/badge/PHP-0a0f1e?style=flat-square&logo=php&logoColor=777BB4)
+![C](https://img.shields.io/badge/C-0a0f1e?style=flat-square&logo=c&logoColor=00599C)
+![C++](https://img.shields.io/badge/C++-0a0f1e?style=flat-square&logo=c%2B%2B&logoColor=00599C)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-0a0f1e?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0a0f1e?style=flat-square&logo=css3&logoColor=1572B6)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0a0f1e?style=flat-square&logo=bootstrap&logoColor=563D7C)
+![React](https://img.shields.io/badge/React-0a0f1e?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-0a0f1e?style=flat-square&logo=node.js&logoColor=339933)
+![MySQL](https://img.shields.io/badge/MySQL-0a0f1e?style=flat-square&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0a0f1e?style=flat-square&logo=mongodb&logoColor=4EA94B)
+
+**Data / AI**
+
+![NumPy](https://img.shields.io/badge/NumPy-0a0f1e?style=flat-square&logo=numpy&logoColor=013243)
+![Pandas](https://img.shields.io/badge/Pandas-0a0f1e?style=flat-square&logo=pandas&logoColor=150458)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-0a0f1e?style=flat-square&logo=scikit-learn&logoColor=F7931E)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-0a0f1e?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0a0f1e?style=flat-square&logo=github&logoColor=ffffff)
+![VS Code](https://img.shields.io/badge/VS_Code-0a0f1e?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
+![Linux](https://img.shields.io/badge/Linux-0a0f1e?style=flat-square&logo=linux&logoColor=FCC624)
+
+---
+
+<!-- ── FEATURED PROJECTS ───────────────────────────────────── -->
+
+## `> ls -la ./projects/featured/`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔷 [Project Name](https://github.com/JeremiaXavier/[REPO-NAME])
+
+> [SHORT PROJECT DESCRIPTION — what it does, what problem it solves]
+
+**Stack:** `Python` `[TECH]` `[TECH]`
+
+**Highlights:**
+- [Key feature or engineering decision]
+- [Notable functionality]
+- [Impact or scale]
+
+[![Repo](https://img.shields.io/badge/View_Repo-0a0f1e?style=flat-square&logo=github&logoColor=00D9B1)](https://github.com/JeremiaXavier/[REPO-NAME])
+[![Demo](https://img.shields.io/badge/Live_Demo-0a0f1e?style=flat-square&logo=vercel&logoColor=00D9B1)]([DEMO-URL])
+
+</td>
+<td width="50%" valign="top">
+
+### 🔷 [Project Name](https://github.com/JeremiaXavier/[REPO-NAME])
+
+> [SHORT PROJECT DESCRIPTION — what it does, what problem it solves]
+
+**Stack:** `JavaScript` `[TECH]` `[TECH]`
+
+**Highlights:**
+- [Key feature or engineering decision]
+- [Notable functionality]
+- [Impact or scale]
+
+[![Repo](https://img.shields.io/badge/View_Repo-0a0f1e?style=flat-square&logo=github&logoColor=00D9B1)](https://github.com/JeremiaXavier/[REPO-NAME])
+[![Demo](https://img.shields.io/badge/Live_Demo-0a0f1e?style=flat-square&logo=vercel&logoColor=00D9B1)]([DEMO-URL])
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔷 [Project Name](https://github.com/JeremiaXavier/[REPO-NAME])
+
+> [SHORT PROJECT DESCRIPTION — what it does, what problem it solves]
+
+**Stack:** `PHP` `MySQL` `[TECH]`
+
+**Highlights:**
+- [Key feature or engineering decision]
+- [Notable functionality]
+- [Impact or scale]
+
+[![Repo](https://img.shields.io/badge/View_Repo-0a0f1e?style=flat-square&logo=github&logoColor=00D9B1)](https://github.com/JeremiaXavier/[REPO-NAME])
+
+</td>
+<td width="50%" valign="top">
+
+### 🔷 [Project Name](https://github.com/JeremiaXavier/[REPO-NAME])
+
+> [SHORT PROJECT DESCRIPTION — what it does, what problem it solves]
+
+**Stack:** `Python` `ML` `[TECH]`
+
+**Highlights:**
+- [Key feature or engineering decision]
+- [Notable functionality]
+- [Impact or scale]
+
+[![Repo](https://img.shields.io/badge/View_Repo-0a0f1e?style=flat-square&logo=github&logoColor=00D9B1)](https://github.com/JeremiaXavier/[REPO-NAME])
+
+</td>
+</tr>
+</table>
+
+> Browse all repositories → [github.com/JeremiaXavier?tab=repositories](https://github.com/JeremiaXavier?tab=repositories)
+
+---
+
+<!-- ── GITHUB ANALYTICS ───────────────────────────────────── -->
+
+## `> git log --stat`
 
 <div align="center">
-  
 
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=JeremiaXavier&" alt="Jeremia" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=JeremiaXavier&show_icons=true&theme=dark&bg_color=0a0f1e&border_color=00D9B1&title_color=00D9B1&icon_color=00D9B1&text_color=c9d1d9&hide_border=false&count_private=true" />
+&nbsp;
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeremiaXavier&layout=compact&theme=dark&bg_color=0a0f1e&border_color=00D9B1&title_color=00D9B1&text_color=c9d1d9&hide_border=false" />
 
+<br/><br/>
 
+<img src="https://streak-stats.demolab.com?user=JeremiaXavier&theme=dark&background=0a0f1e&border=00D9B1&ring=00D9B1&fire=00D9B1&currStreakLabel=00D9B1&sideLabels=c9d1d9&dates=c9d1d9" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JeremiaXavier&theme=react-dark&bg_color=0a0f1e&color=00D9B1&line=00D9B1&point=ffffff&area=true&hide_border=false&border_color=00D9B1" width="96%"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+<!-- ── DSA / PROBLEM SOLVING ─────────────────────────────── -->
+
+## `> grep -r "algorithms" ./brain/`
+
+```
+Exploring:
+  ├── data-structures/
+  │   ├── arrays, linked-lists, trees, graphs, heaps
+  │   └── hash-maps, stacks, queues
+  ├── algorithms/
+  │   ├── sorting, searching, recursion
+  │   ├── dynamic-programming
+  │   └── graph-traversal (BFS, DFS)
+  └── problem-solving/
+      ├── platform: [YOUR PLATFORM e.g. LeetCode / HackerRank]
+      └── focus: efficiency + clean logic
+```
+
+Algorithmic thinking is how I pressure-test my understanding of code. Problems force clarity.
+
+---
+
+<!-- ── DEVELOPMENT PHILOSOPHY ────────────────────────────── -->
+
+## `> diff bad_code.py good_code.py`
+
+```diff
+- write something that works
+- move on immediately
+- treat complexity as a badge
+
++ write something that works
++ understand *why* it works
++ simplify until it's obvious
++ ship, then revisit
+```
+
+The goal isn't clever code—it's code that solves the right problem cleanly. I'd rather spend an hour understanding a system than an afternoon fighting my own assumptions.
+
+---
+
+<!-- ── CONNECT ─────────────────────────────────────────────── -->
+
+## `> curl --contact jeremia-xavier`
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=JeremiaXavier&theme=onestar&no-frame=true" width="800"/>
+<br/>
+
+| Platform | Link |
+|----------|------|
+| 🌐 Portfolio | [jeremiaxavier.github.io](https://jeremiaxavier.github.io) |
+| 💼 LinkedIn | [linkedin.com/in/jeremia-xavier](https://www.linkedin.com/in/jeremia-xavier/) |
+| 📧 Email | [jeremiaxavier@zohomail.in](mailto:jeremiaxavier@zohomail.in) |
+| 🐙 GitHub | [github.com/JeremiaXavier](https://github.com/JeremiaXavier) |
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=JeremiaXavier&color=00D9B1&style=flat-square&label=profile+views)](https://github.com/JeremiaXavier)
 
 </div>
 
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JeremiaXavier&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
-## 🎯 Current Goals for 2026
-
-- 🚀 Master advanced JavaScript frameworks (React, Node.js)
-- 🌐 Contribute to major open-source projects
-- 📱 Build and deploy 5+ full-stack applications
-- 🏅 Enhance problem-solving skills on competitive coding platforms
-- 📚 Write technical blogs and share knowledge
-- 🤝 Network with fellow developers and tech enthusiasts
-
----
-
-## 💼 Featured Projects
-
-<!--<div align="center">
-
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| 🌟 **Project 1** | Brief description of your best project | `JavaScript` `HTML` `CSS` |
-| 🚀 **Project 2** | Another amazing project you've built | `PHP` `MySQL` `Bootstrap` |
-| 💡 **Project 3** | Innovative solution you're proud of | `Python` `MongoDB` |
-
-</div>
-
-> 💡 **Note:** Check out my [repositories](https://github.com/JeremiaXavier?tab=repositories) for more projects!
--->
----
-
-## 📝 Latest Blog Posts
-<!-- BLOG-POST-LIST:START -->
-- Coming soon! I'll be sharing my tech journey and insights
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-I'm always open to interesting conversations and collaboration opportunities!
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jeremiaxavier.github.io)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremia-xavier/)
-[![Email](https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeremiaxavier@zohomail.in)
-
-### 💭 "Code is like humor. When you have to explain it, it's bad." – Cory House
-
-</div>
-
----
-
-<div align="center">
-
-### Show some ❤️ by starring some of the repositories!
-
-![Profile Views](https://komarev.com/ghpvc/?username=JeremiaXavier&color=blueviolet&style=for-the-badge)
-
-**Thank you for visiting my profile!** 😊
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9B1,50:0d1b2a,100:0a0f1e&height=100&section=footer&animation=fadeIn" width="100%"/>
