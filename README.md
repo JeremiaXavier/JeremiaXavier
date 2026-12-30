@@ -13,74 +13,27 @@
  
 </div>
  
-<img src="assets/divider.svg" width="100%"/>
- 
-### 01 — About
- 
-I design, build, and ship complex institutional software end-to-end — from database architecture and backend logic through to the interfaces people use every day. My systems are running in production at engineering colleges and civil service academies across Kerala, handling real student, staff, and administrative data at scale.
- 
-I work as an independent full-stack developer, taking projects from a blank schema to a deployed, maintained product.
- 
-<img src="assets/divider.svg" width="100%"/>
- 
-### 02 — Selected Work
- 
-<div align="center">
+<img src="assets/about-panel.svg" width="100%"/>
  
 <img src="assets/works.png" width="100%" alt="Products built by Jeremia Xavier"/>
  
+<table align="center" width="100%" bgcolor="#ffffff">
+<tr><td align="center">
+ 
+<br/>
+<a href="https://www.jeremia.tech/projects/"><img src="https://img.shields.io/badge/View%20All%20Projects-003f88?style=for-the-badge&labelColor=0a1f3d"/></a>
 <br/><br/>
  
-<a href="https://www.jeremia.tech/projects/"><img src="https://img.shields.io/badge/View%20All%20Projects-003f88?style=for-the-badge&labelColor=0a1f3d"/></a>
+</td></tr>
+</table>
  
-</div>
+<img src="assets/capabilities-panel.svg" width="100%"/>
  
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/clients-panel.svg" width="100%"/>
  
-### 03 — Capabilities
+<img src="assets/stats-header.svg" width="100%"/>
  
-**Languages**
-<img src="https://img.shields.io/badge/PHP-0a1f3d?style=flat-square&logo=php&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Python-0a1f3d?style=flat-square&logo=python&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/JavaScript-0a1f3d?style=flat-square&logo=javascript&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Java-0a1f3d?style=flat-square&logo=openjdk&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/C++-0a1f3d?style=flat-square&logo=c%2B%2B&logoColor=c9962b"/>
- 
-**Frontend**
-<img src="https://img.shields.io/badge/React-0a1f3d?style=flat-square&logo=react&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Next.js-0a1f3d?style=flat-square&logo=next.js&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0a1f3d?style=flat-square&logo=tailwindcss&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Bootstrap-0a1f3d?style=flat-square&logo=bootstrap&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Electron-0a1f3d?style=flat-square&logo=electron&logoColor=c9962b"/>
- 
-**Backend**
-<img src="https://img.shields.io/badge/Node.js-0a1f3d?style=flat-square&logo=node.js&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Express-0a1f3d?style=flat-square&logo=express&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/CodeIgniter%204-0a1f3d?style=flat-square&logo=codeigniter&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Flask-0a1f3d?style=flat-square&logo=flask&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-0a1f3d?style=flat-square&logo=springboot&logoColor=c9962b"/>
- 
-**Database**
-<img src="https://img.shields.io/badge/MySQL-0a1f3d?style=flat-square&logo=mysql&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/MongoDB-0a1f3d?style=flat-square&logo=mongodb&logoColor=c9962b"/>
-<img src="https://img.shields.io/badge/Firebase-0a1f3d?style=flat-square&logo=firebase&logoColor=c9962b"/>
- 
-<img src="assets/divider.svg" width="100%"/>
- 
-### 04 — Clients & Deployments
- 
-<div align="center">
- 
-<img src="https://img.shields.io/badge/Client-MACE%20%E2%80%94%20Civil%20Engineering%20Dept-003f88?style=for-the-badge&labelColor=0a1f3d"/>
-<img src="https://img.shields.io/badge/Client-Nirmala%20Civil%20Service%20Academy-003f88?style=for-the-badge&labelColor=0a1f3d"/>
- 
-</div>
- 
-<img src="assets/divider.svg" width="100%"/>
- 
-### 05 — By the Numbers
- 
-<table align="center" width="100%">
+<table align="center" width="100%" bgcolor="#ffffff">
 <tr>
 <td align="center" valign="middle" width="20%">
  
@@ -102,19 +55,22 @@ I work as an independent full-stack developer, taking projects from a blank sche
 </tr>
 </table>
  
-<div align="center">
+<table align="center" width="100%" bgcolor="#ffffff">
+<tr><td align="center">
  
 <br/>
- 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=JeremiaXavier&bg_color=0a1f3d&color=c9962b&line=c9962b&point=ffffff&area=true&area_color=0f3a6b&hide_border=false&border_color=0f3a6b" width="96%"/>
+<br/><br/>
  
-</div>
+</td></tr>
+</table>
  
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/contact-header.svg" width="100%"/>
  
-### 06 — Contact
+<table align="center" width="100%" bgcolor="#f4f7fb">
+<tr><td align="center">
  
-<div align="center">
+<br/>
  
 | | |
 |---|---|
@@ -127,7 +83,10 @@ I work as an independent full-stack developer, taking projects from a blank sche
  
 <img src="https://komarev.com/ghpvc/?username=JeremiaXavier&color=0a1f3d&style=flat-square&label=profile+views"/>
  
-</div>
+<br/><br/>
+ 
+</td></tr>
+</table>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1f3d,50:0f3a6b,100:c9962b&height=90&section=footer&animation=fadeIn&fontSize=0" width="100%"/>
  
